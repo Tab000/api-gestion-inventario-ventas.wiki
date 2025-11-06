@@ -1,6 +1,6 @@
 El proceso de registro de venta es el flujo crítico de negocio y se implementó como una transacción atómica para garantizar la consistencia del inventario.
 
-Consistencia Transaccional (ASR-CONSISTENCY)
+**Consistencia Transaccional (ASR-CONSISTENCY)**
 
 La consistencia se garantiza ejecutando las siguientes operaciones dentro de una única transacción (BEGIN/COMMIT):
 
